@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22
+
+- chore(deps): require foreline/clean v3.5.0
+
 ## 2026-11-23
 
 - chore(deps): require foreline/clean v3.4.1

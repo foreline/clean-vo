@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8e59aed7339672f444f87ea4ab7ae6ee",
+    "content-hash": "992ae891821e332eaa6f3ed13f1286b1",
     "packages": [
         {
             "name": "brick/math",
@@ -132,11 +132,11 @@
         },
         {
             "name": "foreline/clean",
-            "version": "v3.4.1",
+            "version": "v3.5.0",
             "source": {
                 "type": "git",
                 "url": "git@github.com:foreline/clean.git",
-                "reference": "2273d58c3d066c152448dbb8991b1ba895b7639d"
+                "reference": "4984563aea1ae91f736db1b097850df1975ad2d3"
             },
             "require": {
                 "dragonmantank/cron-expression": "^3.4",
@@ -185,7 +185,7 @@
                 }
             ],
             "description": "PHP clean architecture framework",
-            "time": "2026-11-23T17:35:32+00:00"
+            "time": "2026-12-22T19:18:00+00:00"
         },
         {
             "name": "guzzlehttp/psr7",
